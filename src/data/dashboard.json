@@ -1,0 +1,105 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "name": "CSPM Executive Dashboard",
+      "tabLabel": "CSPM",
+      "widgets": [
+        {
+          "id": "cloud-accounts",
+          "name": "Cloud Accounts",
+          "text": "Overview of connected cloud accounts across your environment.",
+          "type": "donut",
+          "data": {
+            "total": 2,
+            "totalLabel": "Total",
+            "segments": [
+              { "label": "Connected", "value": 2, "color": "#1F4B99" },
+              { "label": "Not Connected", "value": 2, "color": "#A8C5DA" }
+            ]
+          }
+        },
+        {
+          "id": "cloud-account-risk",
+          "name": "Cloud Account Risk Assessment",
+          "text": "Risk posture across cloud account security checks.",
+          "type": "donut",
+          "data": {
+            "total": 9659,
+            "totalLabel": "Total",
+            "segments": [
+              { "label": "Failed", "value": 1689, "color": "#B91C1C" },
+              { "label": "Warning", "value": 681, "color": "#F59E0B" },
+              { "label": "Not available", "value": 36, "color": "#D1D5DB" },
+              { "label": "Passed", "value": 7253, "color": "#16A34A" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard",
+      "tabLabel": "CWPP",
+      "widgets": [
+        {
+          "id": "namespace-alerts",
+          "name": "Top 5 Namespace Specific Alerts",
+          "text": "No Graph data available!",
+          "type": "empty"
+        },
+        {
+          "id": "workload-alerts",
+          "name": "Workload Alerts",
+          "text": "No Graph data available!",
+          "type": "empty"
+        }
+      ]
+    },
+    {
+      "id": "registry",
+      "name": "Registry Scan",
+      "tabLabel": "Image",
+      "widgets": [
+        {
+          "id": "image-risk",
+          "name": "Image Risk Assessment",
+          "text": "Vulnerability distribution across scanned container images.",
+          "type": "stacked-bar",
+          "data": {
+            "total": 1470,
+            "totalLabel": "Total Vulnerabilities",
+            "segments": [
+              { "label": "Critical", "value": 9, "color": "#7F1D1D" },
+              { "label": "High", "value": 150, "color": "#DC2626" },
+              { "label": "Medium", "value": 520, "color": "#F97316" },
+              { "label": "Low", "value": 791, "color": "#FBBF24" }
+            ]
+          }
+        },
+        {
+          "id": "image-security",
+          "name": "Image Security Issues",
+          "text": "Security issues found across scanned images.",
+          "type": "stacked-bar",
+          "data": {
+            "total": 2,
+            "totalLabel": "Total Images",
+            "segments": [
+              { "label": "Critical", "value": 2, "color": "#7F1D1D" },
+              { "label": "High", "value": 2, "color": "#DC2626" },
+              { "label": "Medium", "value": 1, "color": "#F97316" },
+              { "label": "Low", "value": 1, "color": "#9CA3AF" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "ticket",
+      "name": "Ticket Dashboard",
+      "tabLabel": "Ticket",
+      "widgets": []
+    }
+  ]
+}
